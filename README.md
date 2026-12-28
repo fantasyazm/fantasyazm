@@ -68,7 +68,7 @@
 | :--- | :--- | :--- | :--- |
 | [**`opsagent-studio`**](https://github.com/fantasyazm/opsagent-studio) `In Active Engineering` | AI Agent & RAG | 自动化运维排障平台：LangGraph Multi-Agent 状态机 + 标准 MCP 工具层 + Hybrid RAG 与评测体系（即将开源）<br>Automated ops troubleshooting platform with LangGraph Multi-Agent, MCP, Hybrid RAG & Eval (Open-sourcing soon) | `Python` `FastAPI` `LangGraph` `MCP` `Hybrid RAG` |
 | [**`smartrent-platform`**](https://github.com/fantasyazm/smartrent-platform) | Java + AI Full-Stack | 智慧租房全栈平台：8 模块分层架构、12/12 集成测试通过、Spring AI 7 `@Tool` 业务工具调用与双端交互<br>Full-stack rental platform: 8-module architecture, 12/12 integration tests, 7 Spring AI `@Tool` integrations | `Java 21` `Spring Boot 4` `PostgreSQL 18` `Redis` `Spring AI` `Vue 3` |
-| [**`aula-f87pro-studio`**](https://github.com/fantasyazm/aula-f87pro-studio) | Systems & HID | 有线 / 2.4G 双模 HID 硬件驱动：常驻内存 `-78.3%`、空闲 CPU `0.00%`、`/api/state` 瘦身 `~95x`、23/23 单测通过<br>Dual-mode HID keyboard driver: `-78.3%` resident memory, `0.00%` idle CPU, `~95x` smaller `/api/state`, 23/23 unit tests | `Python` `FastAPI` `React 19` `TypeScript` `HID` |
+| [**`aula-f87pro-studio-oss`**](https://github.com/fantasyazm/aula-f87pro-studio-oss) | Systems & HID | 有线 / 2.4G 双模 HID 硬件驱动：常驻内存 `-78.3%`、空闲 CPU `0.00%`、`/api/state` 瘦身 `~95x`、31/31 单测通过<br>Dual-mode HID keyboard driver: `-78.3%` resident memory, `0.00%` idle CPU, `~95x` smaller `/api/state`, 31/31 unit tests | `Python` `FastAPI` `React 19` `TypeScript` `HID` |
 | [**`Accompaniment Studio`**](https://fantasyazm.loc.cc/) `Source Private` | Audio DSP & Web | AI 音频源分离与 AudioWorklet 实时定调变调系统；源码私有，可访问个人站查看脱敏架构与交互说明<br>AI audio source separation & AudioWorklet real-time pitch/key shifting studio; view architecture & interactive demo on portfolio | `Vue 3` `AudioWorklet` `FastAPI` `Demucs` `Phase Vocoder` |
 
 ---
@@ -94,5 +94,5 @@
 
 ## Contact · 联系
 
-- **Portfolio / 个人作品集站**：[https://fantasyazm.loc.cc/](https://fantasyazm.loc.cc/)
+- **Portfolio / 个人作品集站**：[https://fantasyazm.loc.cc/](https://fantasyazm.loc.cc/) · 开源仓库：[`fantasyazm/fantasyazm.loc.cc`](https://github.com/fantasyazm/fantasyazm.loc.cc)
 - **Email / 联系邮箱**：[`fantasyazm@outlook.com`](mailto:fantasyazm@outlook.com)
